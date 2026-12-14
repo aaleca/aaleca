@@ -1,6 +1,6 @@
 # Hi, I'm Aaron Levi
 
-Software developer and founder of [krotesq](https://github.com/krotesq). I like open source, building hardware and running a homelab. Besides that, I'm into games, books, photography and bouldering.
+Software developer and founder of [krotesq](https://github.com/krotesq). I like open source, building hardware and running a homelab. Besides that, I'm into games, books, photo/videography and bouldering.
 
 ### Some projects
 
