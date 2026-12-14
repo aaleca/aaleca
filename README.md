@@ -1,8 +1,8 @@
-# hi, i'm aaron levi
+# Hi, I'm Aaron Levi
 
-Software developer and founder of [Krotesq](https://github.com/krotesq). I like open source, building hardware and running a homelab. Besides that, I'm into games, books, photography and bouldering.
+Software developer and founder of [krotesq](https://github.com/krotesq). I like open source, building hardware and running a homelab. Besides that, I'm into games, books, photography and bouldering.
 
-### some projects
+### Some projects
 
 - [krotesq/vivery](https://github.com/krotesq/vivery): Self-hostable restreaming server and compositor
 - [krotesq/tanteo](https://github.com/krotesq/tanteo): Hardware padel scoreboard with proximity sensors
@@ -15,7 +15,7 @@ Software developer and founder of [Krotesq](https://github.com/krotesq). I like 
 - [smonify](https://github.com/aaronlyy/smonify): Self-hostable link shortening service
 
 
-### stuff i use
+### Stuff I use
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
@@ -30,10 +30,10 @@ Software developer and founder of [Krotesq](https://github.com/krotesq). I like 
 ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?logo=coolify&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-### links
+### Links
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](DISCORD_URL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](LINKEDIN_URL)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?logo=tryhackme&logoColor=white)](TRYHACKME_URL)
-[![Website](https://img.shields.io/badge/Website-000000?logo=safari&logoColor=white)](WEBSITE_URL)
+[![Website](https://img.shields.io/badge/Website-000000?logo=safari&logoColor=white)](https://aaleca.dev)
 [![Krotesq](https://img.shields.io/badge/Krotesq-111111)](https://krotesq.com)
